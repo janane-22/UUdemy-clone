@@ -127,7 +127,10 @@ justify-content: space-between;
 margin-top: 10px;
 }
 .recommended__container__coursecard{
-width: 300px;
+    flex-grow: 1;
+    flex-basis: 20%;
+    margin: 5px;
+/* width: 300px; */
 }
 .recommended__container__coursecard img{
     height: 50%;
@@ -179,4 +182,26 @@ width: 300px;
 }
 .footer__one p{
     margin: 20px;
+}
+/* media queries */
+@media screen and (max-width:800px){
+    body{
+        font-size: 10px ;
+    }
+}
+@media screen and (max-width:600px){
+    .recommended__container__coursecard{
+        flex-basis: 40%;
+    }
+    .categories{
+        display: none;
+    }
+    .navbar__s2, .navbar__s3{
+        display: none;
+    }
+}
+@media screen and (min-width:600px) {
+    .navbar__s4{
+         display: none;
+    }
 }
